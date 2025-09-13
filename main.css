@@ -1,0 +1,193 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+body{
+    font-family: "Roboto";
+}
+.wrapper{
+    background-image: url(d22ff646d9597e221db37f94dd885e91ab17052e.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 1024px;
+}
+.container{
+    max-width: 1440px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 20px;
+    padding-left: 10px;
+}
+.navigator{
+    display: flex; 
+    gap: 30px; 
+}
+.yebanivrot{
+    color: white;
+    padding-top: 15px;
+    padding-left: 20px;
+}
+.tyty{
+    display: flex;
+    width: 243px;
+    height: 50px;
+    background-color: #009FF5B5;
+    border-radius: 10px;
+}
+.pizdez{
+    color: white;
+    padding-top: 15px;
+    padding-left: 580px;
+}
+.suka{
+    color: white;
+    padding-top: 15px;
+}
+.gondonnmnnn{
+    display: flex;
+    align-items: center;
+    ;
+}
+.vip{
+    width: 604px;
+    height: 103px;
+    background-color: #FFC611;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50px;
+    border: 11px solid #5A5555;
+    
+}
+.ooook{
+    display: flex;
+    justify-content: center;
+    padding-top: 150px
+}
+.header2{
+    padding-top: 150px
+}
+
+.container2{
+    max-width: 1440px;
+    width: 100%;
+    margin: 0 auto;
+    padding-left: 10px;
+
+}
+.gonshik{
+    display: flex;
+    justify-content: space-between;
+    
+}
+.porno{
+    width: 361px;
+    height: 50px;
+    background-color: #1F1F1F;
+    color: yellow;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 36px;
+}
+.headerbig{
+    background-color: black;
+    height: 1042px;
+}
+
+.word{
+    color: grey;
+}
+.worddds{
+    display: flex;
+    justify-content: center;
+    padding-top: 61px
+}
+.header4{
+    padding-top: 40px;
+}
+.container4{
+    max-width: 1440px;
+    width: 100%;
+    margin: 0 auto;
+    padding-left: 10px;
+    
+}
+.weey{
+    color: #fff;
+}
+.batya{
+    display: flex;
+    gap: 65px;
+}
+.jjjjj{
+    color: white;
+}
+.dolbna{
+    width: 150px;
+    height: 35px;
+    background-color: #535353;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 174px;
+}
+.header5{
+    padding-top: 90px
+}
+.container5{
+    max-width: 1440px;
+    width: 100%;
+    margin: 0 auto;
+    padding-left: 10px;
+}
+.yeban1{
+    color: white;
+}
+    .navigator5{
+        display: flex;
+    }
+.orapka{
+    width: 150px;
+    height: 35px;
+    background-color: #FFC200;
+    display: flex;justify-content: center;
+    align-items: center;
+    margin-top: 175px;
+}
+.jaska{
+    margin-left: 255px;
+}
+.container6{
+    max-width: 1440px;
+    width: 100%;
+    margin: 0 auto;
+    padding-left: 10px;
+    
+}
+.header6{
+    background-color: #FFC611;
+    height: 158px;
+    margin-top: 45px;
+}
+
+.loxosn{
+    margin-top: 40px;
+}
+.navigator6{
+    display: flex;
+}
+.kaka{
+    margin-top: 40px;
+    gap: 30px;
+    display: flex;
+    padding-left: 920px;
+}
+.uu{
+    
+}
+
+
